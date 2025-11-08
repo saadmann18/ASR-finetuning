@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+voice_ai/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model checkpoints (large files)
+whisper_test_tuned/
+whisper_fine_tuned_final/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Data
+data/
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# Logs
+logs/
+*.log
+training_output.log
+training_log.txt
+
+# TensorBoard
+runs/
+events.out.tfevents.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Evaluation results
+evaluation_results.json
+results/
+
+# Environment variables
+.env
+.env.local
+
+# Docker
+*.tar
+docker-compose.override.yml

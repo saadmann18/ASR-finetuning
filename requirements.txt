@@ -1,0 +1,25 @@
+# Core ML/DL frameworks
+torch>=2.2.0
+transformers>=4.42.0
+datasets>=2.19.0
+accelerate>=0.30.0
+
+# Audio processing
+librosa>=0.10.1
+soundfile>=0.12.1
+
+# Metrics and evaluation
+jiwer>=3.0.4
+evaluate>=0.4.1
+
+# Utilities
+numpy>=1.24.0
+sentencepiece>=0.2.0
+einops>=0.7.0
+
+# Logging and visualization
+tensorboard>=2.16.0
+tensorboardX>=2.6.2
+
+# Optional: Flash Attention 2 (requires CUDA)
+# flash-attn>=2.5.0  # Uncomment if you have CUDA toolkit installed

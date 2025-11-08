@@ -1,0 +1,10 @@
+# API Dependencies
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Demo Dependencies
+gradio>=4.0.0
+
+# Additional utilities
+aiofiles>=23.2.1
